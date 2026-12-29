@@ -1,0 +1,12 @@
+{
+  "format": 2,
+  "id": "kh2-guest",
+  "name": "Ratchet in Kingdom Hearts II (guest)",
+  "version": "0.1.0",
+  "author": "unset",
+  "description": "Runs Ratchet's own controller on a Kingdom Hearts II room.",
+  "license": "GPL-3.0-or-later",
+  "api": "1.35",
+  "games": { "rac2": ["ntsc"] },
+  "hooks": []
+}

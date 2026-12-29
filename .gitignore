@@ -1,0 +1,4 @@
+# Player-owned disc images, extracted data, converted rooms and runtime traces
+/build/
+__pycache__/
+*.py[cod]

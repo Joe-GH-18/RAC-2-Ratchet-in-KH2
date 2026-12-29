@@ -1,0 +1,12 @@
+[
+  {"name":"run_stop_turn","states":[2,0,2,0],"steps":[[24,"","up"],[16],[21,"","down"],[15]]},
+  {"name":"jump","states":[7,0],"steps":[[15,"cross"],[65]]},
+  {"name":"double_jump","states":[7,14,0],"steps":[[13,"cross"],[7],[12,"cross"],[68]]},
+  {"name":"high_jump_glide","states":[4,15,8,6,0],"steps":[[12,"r1"],[14,"r1 cross"],[105,"cross"],[72]]},
+  {"name":"crouch","states":[4,0],"steps":[[20,"r1"],[20]]},
+  {"name":"wrench_combo","states":[0,19,0],"sequences":[0,23,24,25],"steps":[[6,"square"],[14],[6,"square"],[17],[7,"square"],[65]]},
+  {"name":"hyper_strike","states":[7,20,0],"steps":[[14,"cross"],[10,"square"],[60]]},
+  {"name":"fire_moving","states":[2,0],"steps":[[21,"circle","up"],[28]]},
+  {"name":"strafe_flip","states":[2,11,0],"steps":[[14,"l2","left"],[14,"l2 cross","left"],[65,"l2"],[20]]},
+  {"name":"long_jump","states":[2,4,10,3],"steps":[[16,"","up"],[4,"r1","up"],[18,"r1 cross","up"],[100]]}
+]
